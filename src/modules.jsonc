@@ -228,6 +228,7 @@
 
 	/* --- Network --- */
 	"network": {
+	    "on-click-right":       "nm-sidebar --toggle",
   	    "format":               "{icon} {essid}",
         "format-alt":           "{icon} 󰳘 {bandwidthUpBytes} 󰱦 {bandwidthDownBytes}",
         "format-disabled":      "{icon}",
