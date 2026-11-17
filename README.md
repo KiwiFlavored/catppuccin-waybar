@@ -42,6 +42,21 @@ Coming soon
 - `backup`: Move your current Waybar config to a timestamped backup.
 - `clean`: Clear the built configuration to allow building a new one.
 
+## Dependencies
+
+This configuration requires the use of a [Nerd Font](https://github.com/ryanoasis/nerd-fonts), and is designed for the [0xProto](https://github.com/0xType/0xProto) Nerd Font specifically.
+
+Some modules in this Waybar configuration rely on, in whole or in part, the following packages:
+- `blueman`
+- `brightnessctl`
+- `hyprland`
+- `libnotify`
+- `nm-sidebar`
+- `pipewire-pulse`
+- `swaync`
+- `wireplumber`
+
+
 ## Contributing
 
 Contributions are welcome! Feel free to open issues or submit pull requests.
