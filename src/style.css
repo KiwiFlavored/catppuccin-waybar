@@ -11,7 +11,7 @@
 /* ----- Waybar ----- */
 window#waybar {
     color: @text;
-    background: @base;
+    background: @mantle;
     border-radius: 10px;
 }
 
